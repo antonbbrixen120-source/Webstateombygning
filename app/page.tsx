@@ -15,11 +15,10 @@ export default function Home() {
       <div className="absolute h-[600px] w-[600px] rounded-full bg-cyan-400/15 blur-[140px]" />
       <div className="absolute h-[500px] w-[500px] rounded-full bg-fuchsia-500/15 blur-[130px]" />
 
-      {/* LIGHT BEAMS */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute left-0 top-[-15%] h-[130%] w-[42vw] bg-gradient-to-r from-transparent via-cyan-300/22 to-transparent blur-xl animate-[beam_13s_linear_infinite]" />
-        <div className="absolute left-0 top-[-15%] h-[130%] w-[35vw] bg-gradient-to-r from-transparent via-fuchsia-300/20 to-transparent blur-xl animate-[beam_17s_linear_infinite]" />
-        <div className="absolute left-0 top-[-15%] h-[130%] w-[52vw] bg-gradient-to-r from-transparent via-white/12 to-transparent blur-2xl animate-[beam_22s_linear_infinite]" />
+        <div className="absolute left-0 top-[-15%] h-[130%] w-[42vw] animate-[beam_13s_linear_infinite] bg-gradient-to-r from-transparent via-cyan-300/22 to-transparent blur-xl" />
+        <div className="absolute left-0 top-[-15%] h-[130%] w-[35vw] animate-[beam_17s_linear_infinite] bg-gradient-to-r from-transparent via-fuchsia-300/20 to-transparent blur-xl" />
+        <div className="absolute left-0 top-[-15%] h-[130%] w-[52vw] animate-[beam_22s_linear_infinite] bg-gradient-to-r from-transparent via-white/12 to-transparent blur-2xl" />
       </div>
 
       <section className="relative z-10 flex w-full max-w-6xl flex-col items-center justify-center">
@@ -63,25 +62,31 @@ export default function Home() {
 
       {showContact && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-5 backdrop-blur-xl">
-          <div className="relative w-full max-w-2xl rounded-[1.6rem] border border-cyan-200/25 bg-[#120022]/95 px-6 py-10 text-center shadow-[0_0_90px_#22d3ee88]">
+          <div className="relative w-full max-w-[1000px] rounded-[1.8rem] border border-cyan-200/25 bg-[#120022]/95 px-8 py-12 text-center shadow-[0_0_100px_#22d3ee88,0_0_160px_#d946ef55]">
             <button
               onClick={() => setShowContact(false)}
-              className="absolute right-5 top-5 rounded-full border border-white/20 bg-white/10 p-2"
+              className="absolute right-5 top-5 rounded-full border border-white/20 bg-white/10 p-2 text-white/80 transition hover:scale-110 hover:bg-white/20"
               aria-label="Luk kontakt"
             >
-              <X size={16} />
+              <X size={18} />
             </button>
 
-            <p className="text-xs uppercase tracking-[0.4em] text-fuchsia-200/70">
+            <p className="text-xs font-bold uppercase tracking-[0.45em] text-fuchsia-200/70">
               Direkte kontakt
             </p>
 
             <a
               href="mailto:webstate.kontakt@gmail.com"
-              className="mt-6 block break-all bg-gradient-to-r from-cyan-200 via-white to-fuchsia-200 bg-clip-text text-[clamp(1.5rem,4vw,3rem)] font-black text-transparent"
+              className="mx-auto mt-8 block w-full bg-gradient-to-r from-cyan-200 via-white to-fuchsia-200 bg-clip-text pb-3 text-center text-[clamp(1.6rem,5vw,4.3rem)] font-black leading-[1.18] tracking-tight text-transparent drop-shadow-[0_0_40px_rgba(34,211,238,0.65)] md:whitespace-nowrap"
             >
               webstate.kontakt@gmail.com
             </a>
+
+            <p className="mt-4 text-sm text-cyan-100/55">
+              Klik på mailen for at åbne din mail-app
+            </p>
+
+            <div className="mx-auto mt-7 h-[2px] w-52 bg-gradient-to-r from-transparent via-cyan-300 to-transparent shadow-[0_0_25px_#22d3ee]" />
           </div>
         </div>
       )}
