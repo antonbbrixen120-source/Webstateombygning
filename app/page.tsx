@@ -77,7 +77,7 @@ export default function Home() {
             </p>
 
             <a
-              href="mailto:Kontakt@Webstate.dk"
+              href="mailto:webstate.kontakt@gmail.com"
               className="mt-6 block break-all bg-gradient-to-r from-cyan-200 via-white to-fuchsia-200 bg-clip-text text-[clamp(1.5rem,4vw,3rem)] font-black text-transparent"
             >
               Kontakt@Webstate.dk
