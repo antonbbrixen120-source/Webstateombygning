@@ -61,8 +61,8 @@ export default function Home() {
       </section>
 
       {showContact && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-5 backdrop-blur-xl">
-          <div className="relative w-full max-w-[1000px] rounded-[1.8rem] border border-cyan-200/25 bg-[#120022]/95 px-8 py-12 text-center shadow-[0_0_100px_#22d3ee88,0_0_160px_#d946ef55]">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4 backdrop-blur-xl">
+          <div className="relative w-full max-w-[1180px] rounded-[1.8rem] border border-cyan-200/25 bg-[#120022]/95 px-10 py-12 text-center shadow-[0_0_100px_#22d3ee88,0_0_160px_#d946ef55]">
             <button
               onClick={() => setShowContact(false)}
               className="absolute right-5 top-5 rounded-full border border-white/20 bg-white/10 p-2 text-white/80 transition hover:scale-110 hover:bg-white/20"
@@ -77,7 +77,7 @@ export default function Home() {
 
             <a
               href="mailto:webstate.kontakt@gmail.com"
-              className="mx-auto mt-8 block w-full bg-gradient-to-r from-cyan-200 via-white to-fuchsia-200 bg-clip-text pb-3 text-center text-[clamp(1.6rem,5vw,4.3rem)] font-black leading-[1.18] tracking-tight text-transparent drop-shadow-[0_0_40px_rgba(34,211,238,0.65)] md:whitespace-nowrap"
+              className="mx-auto mt-8 block w-full bg-gradient-to-r from-cyan-200 via-white to-fuchsia-200 bg-clip-text pb-4 text-center text-[clamp(1.45rem,4.35vw,4rem)] font-black leading-[1.2] tracking-[-0.04em] text-transparent drop-shadow-[0_0_40px_rgba(34,211,238,0.65)] md:whitespace-nowrap"
             >
               webstate.kontakt@gmail.com
             </a>
